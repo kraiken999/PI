@@ -1,0 +1,23 @@
+index.html
+README.md
+
+assets/
+  site.css
+  site.js
+
+data/
+  pi_digits_10000.json
+  final_analysis.json
+
+paper/
+  main.tex
+  pi-decimal-framework.pdf
+  figures/
+    final_autocorrelation.png
+    final_digit_frequency.png
+    final_run_counts.png
+    final_truncation_error.png
+
+.github/
+  workflows/
+    pages.yml
